@@ -46,4 +46,4 @@ A single-page static portfolio served from the project root. Use semantic HTML, 
 - Video learning: playlist/video model, FFmpeg-based transcoding into segmented streaming formats, object storage/CDN, Socket.IO rooms for live comments, persistent personal notes scoped to a user and video, and graceful offline/slow-network behavior. Clearly identify as an architecture concept.
 
 ## Runtime and validation
-Serve files from project root on the declared preview port with Python's standard HTTP server. Provide root-level `/manus-routes.json` with `/` before starting/validating the preview. Validate assets and links with HTTP and inspect automatic source diagnostics. Keep all visitor-facing links relative except `mailto:`.
+Serve files from project root on the declared preview port with Python's standard HTTP server. Provide root-level `/manus-routes.json` with `/` before starting/validating the preview. For a publishable static package, `build.sh` copies the site, route manifest and assets into `dist/` without adding a dependency. Validate assets and links with HTTP and inspect automatic source diagnostics. Keep all visitor-facing links relative except `mailto:`.
